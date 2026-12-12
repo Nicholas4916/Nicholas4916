@@ -1,4 +1,3 @@
-
 # Nicholas Davis
 
 **Information Technology Student | Cybersecurity & IT Infrastructure**
@@ -16,30 +15,58 @@ I'm an Information Technology student at Florida A&M University with interests i
 
 | Category | Skills |
 |---|---|
-| Networking | TCP/IP, VLANs, DHCP, Subnetting, ACLs |
-| Operating Systems | Windows, Linux |
-| Programming | C++, HTML, CSS |
-| Tools | Cisco Packet Tracer, Cisco IOS, GitHub |
-| Security | Network Segmentation, Access Control |
+| Networking | TCP/IP, VLANs, DHCP, Subnetting, ACLs, Routing and Switching |
+| Operating Systems | Windows Server 2025, Windows 11, Linux |
+| Systems Administration | Active Directory, DNS, Group Policy, NTFS, SMB |
+| Programming & Scripting | C++, Python, PowerShell, HTML, CSS |
+| Tools | Cisco Packet Tracer, Cisco IOS, VirtualBox, Git, GitHub |
+| Security | Network Segmentation, Access Control, Identity and Access Management, Least Privilege |
 
 ## Featured Projects
 
+### Active Directory Home Lab
+**Status: Completed**
+
+Built a simulated enterprise environment using Windows Server 2025 and Windows 11 Enterprise.
+
+- Configured an Active Directory domain controller and DNS services.
+- Created six employee accounts across three departmental organizational units.
+- Implemented security groups, Group Policy, and NTFS folder permissions.
+- Configured a domain-joined Windows 11 workstation.
+- Practiced password resets, account disabling, authentication, and technical troubleshooting.
+
+[View Project](https://github.com/Nicholas4916/active-directory-home-lab)
+
 ### Small Business Network Infrastructure Lab
-Designed and configured a simulated business network featuring three departmental VLANs, inter-VLAN routing, DHCP, and network security policies.
+**Status: Completed**
+
+Designed and configured a simulated business network using Cisco Packet Tracer.
+
+- Implemented three departmental VLANs.
+- Configured DHCP, IPv4 addressing, trunking, and inter-VLAN routing.
+- Implemented extended access control lists.
+- Tested network connectivity and departmental access restrictions.
 
 [View Project](https://github.com/Nicholas4916/small-business-network-lab)
 
 ### Personal IT Portfolio
-Professional website showcasing my technical projects, education, experience, and resume.
+**Status: Completed**
 
-[View Portfolio](https://nicholas4916.github.io/)
+Developed a responsive personal website showcasing my technical projects, education, technical skills, campus involvement, and resume using HTML, CSS, and GitHub Pages.
+
+[View Portfolio](https://nicholas4916.github.io/index.html)
 
 ## Currently Working On
 
-- Active Directory and Windows Server Administration
-- IT infrastructure and virtualization
-- Cybersecurity fundamentals
-- Technical project development
+- Linux Server Administration Lab
+- Linux user and permission management
+- SSH and remote server administration
+- Server configuration and security
+
+## Upcoming Projects
+
+- Python IT Automation
+- SIEM Security Monitoring Lab
 
 ## Career Interests
 
@@ -53,4 +80,4 @@ Currently seeking Summer 2027 internship opportunities.
 
 ## Connect With Me
 
-[LinkedIn](https://www.linkedin.com/in/nicholas-davis3/) | [Portfolio](https://nicholas4916.github.io/) | [Resume](https://nicholas4916.github.io/resume.pdf)
+[LinkedIn](https://www.linkedin.com/in/nicholas-davis3/) | [Portfolio](https://nicholas4916.github.io/index.html) | [Resume](https://nicholas4916.github.io/resume.pdf)
